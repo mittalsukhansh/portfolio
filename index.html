@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sukhansh Mittal | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sukhansh Mittal - Student at Thapar Institute, passionate about Operating Systems and Photography"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <span class="logo-text">SM</span>
+          <span class="logo-dot"></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#os" class="nav-link">OS</a></li>
+          <li><a href="#photography" class="nav-link">Photography</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <svg
+              class="sun-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg
+              class="moon-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#os" class="mobile-nav-link">OS</a></li>
+        <li><a href="#photography" class="mobile-nav-link">Photography</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-in">
+          <span class="badge-dot"></span>
+          <span>Available for opportunities</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="greeting animate-slide-up">Hi, I am</span>
+          <span class="name animate-slide-up delay-1">SM</span>
+          <span class="full-name animate-slide-up delay-2"
+            >Sukhansh Mittal</span
+          >
+        </h1>
+        <p class="hero-subtitle animate-fade-in delay-3">
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor">|</span>
+        </p>
+        <div class="hero-cta animate-fade-in delay-4">
+          <a href="#about" class="btn btn-primary">
+            <span>Explore My Work</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+        <div class="hero-stats animate-fade-in delay-5">
+          <div class="stat">
+            <span class="stat-number" data-count="3">0</span>
+            <span class="stat-label">Years Coding</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-count="50">0</span
+            ><span class="stat-plus">+</span>
+            <span class="stat-label">Photos Captured</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-count="5">0</span>
+            <span class="stat-label">OS Projects</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual animate-float">
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">sukhansh@thapar:~</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line">
+              <span class="prompt">$</span>
+              <span class="command" id="terminalCommand"></span>
+              <span class="terminal-cursor">▊</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator animate-bounce">
+        <span>Scroll</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <polyline points="19 12 12 19 5 12"></polyline>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag animate-on-scroll">About Me</span>
+          <h2 class="section-title animate-on-scroll">
+            The Person Behind<br /><span class="gradient-text"
+              >The Code & Lens</span
+            >
+          </h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image animate-on-scroll">
+            <div class="image-frame">
+              <div class="image-placeholder">
+                <span class="initials">SM</span>
+              </div>
+              <div class="image-glow"></div>
+            </div>
+            <div class="floating-badge badge-1">
+              <span>🎓</span> Thapar Institute
+            </div>
+            <div class="floating-badge badge-2">
+              <span>💻</span> OS Enthusiast
+            </div>
+            <div class="floating-badge badge-3">
+              <span>📷</span> Photographer
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="about-text animate-on-scroll">
+              I'm <strong>Sukhansh Mittal</strong>, a passionate student at
+              <strong>Thapar Institute of Engineering and Technology</strong>.
+              My journey in tech started with curiosity about how operating
+              systems work at their core — from kernel architectures to process
+              scheduling algorithms.
+            </p>
+            <p class="about-text animate-on-scroll">
+              When I'm not diving deep into system internals or writing
+              low-level code, you'll find me behind a camera lens, capturing the
+              world through a different perspective. Photography taught me
+              patience and attention to detail — skills that translate
+              beautifully into debugging complex systems.
+            </p>
+            <div class="about-highlights animate-on-scroll">
+              <div class="highlight">
+                <div class="highlight-icon">🖥️</div>
+                <div class="highlight-content">
+                  <h4>Operating Systems</h4>
+                  <p>Kernels, Schedulers, Memory Management</p>
+                </div>
+              </div>
+              <div class="highlight">
+                <div class="highlight-icon">📸</div>
+                <div class="highlight-content">
+                  <h4>Photography</h4>
+                  <p>Landscapes, Portraits, Street</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operating Systems Section -->
+    <section id="os" class="os-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag animate-on-scroll">Technical Expertise</span>
+          <h2 class="section-title animate-on-scroll">
+            Operating Systems<br /><span class="gradient-text"
+              >& Low-Level Magic</span
+            >
+          </h2>
+        </div>
+
+        <div class="os-intro animate-on-scroll">
+          <p>
+            From understanding how the Linux kernel manages processes to
+            implementing custom schedulers, I'm fascinated by the layers that
+            make computers tick.
+          </p>
+        </div>
+
+        <div class="os-grid">
+          <div class="os-card animate-on-scroll">
+            <div class="os-card-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <line x1="9" y1="1" x2="9" y2="4"></line>
+                <line x1="15" y1="1" x2="15" y2="4"></line>
+                <line x1="9" y1="20" x2="9" y2="23"></line>
+                <line x1="15" y1="20" x2="15" y2="23"></line>
+                <line x1="20" y1="9" x2="23" y2="9"></line>
+                <line x1="20" y1="14" x2="23" y2="14"></line>
+                <line x1="1" y1="9" x2="4" y2="9"></line>
+                <line x1="1" y1="14" x2="4" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Kernel Development</h3>
+            <p>
+              Understanding and modifying Linux kernel modules, system calls,
+              and interrupt handling.
+            </p>
+            <div class="os-card-tags">
+              <span>Linux</span>
+              <span>C</span>
+              <span>Assembly</span>
+            </div>
+          </div>
+
+          <div class="os-card animate-on-scroll">
+            <div class="os-card-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <circle cx="12" cy="12" r="3"></circle>
+                <path
+                  d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+                ></path>
+              </svg>
+            </div>
+            <h3>Process Scheduling</h3>
+            <p>
+              Implementing and analyzing various scheduling algorithms - FCFS,
+              SJF, Round Robin, and Priority-based.
+            </p>
+            <div class="os-card-tags">
+              <span>Algorithms</span>
+              <span>Concurrency</span>
+            </div>
+          </div>
+
+          <div class="os-card animate-on-scroll">
+            <div class="os-card-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3>Memory Management</h3>
+            <p>
+              Virtual memory, paging, segmentation, and memory allocation
+              strategies deep dive.
+            </p>
+            <div class="os-card-tags">
+              <span>Paging</span>
+              <span>Virtual Memory</span>
+            </div>
+          </div>
+
+          <div class="os-card animate-on-scroll">
+            <div class="os-card-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </div>
+            <h3>Shell Programming</h3>
+            <p>
+              Custom shell implementations, scripting, and command-line tool
+              development.
+            </p>
+            <div class="os-card-tags">
+              <span>Bash</span>
+              <span>POSIX</span>
+              <span>Scripting</span>
+            </div>
+          </div>
+
+          <div class="os-card animate-on-scroll">
+            <div class="os-card-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>System Security</h3>
+            <p>
+              Understanding security primitives, access control, and system
+              hardening techniques.
+            </p>
+            <div class="os-card-tags">
+              <span>Security</span>
+              <span>Permissions</span>
+            </div>
+          </div>
+
+          <div class="os-card animate-on-scroll">
+            <div class="os-card-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+                ></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3>File Systems</h3>
+            <p>
+              Exploring ext4, NTFS, and designing custom file system structures.
+            </p>
+            <div class="os-card-tags">
+              <span>ext4</span>
+              <span>I/O</span>
+              <span>Storage</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code Showcase -->
+        <div class="code-showcase animate-on-scroll">
+          <div class="code-header">
+            <span class="code-filename">process_scheduler.c</span>
+            <div class="code-dots"><span></span><span></span><span></span></div>
+          </div>
+          <pre
+            class="code-block"
+          ><code><span class="keyword">struct</span> <span class="type">Process</span> {
+    <span class="type">int</span> pid;
+    <span class="type">int</span> burst_time;
+    <span class="type">int</span> priority;
+    <span class="type">enum</span> State state;
+};
+
+<span class="keyword">void</span> <span class="function">schedule</span>(<span class="type">Process</span> *queue, <span class="type">int</span> n) {
+    <span class="comment">// Round Robin with quantum = 4ms</span>
+    <span class="keyword">while</span> (has_ready_process(queue)) {
+        <span class="type">Process</span> *p = get_next(queue);
+        execute(p, QUANTUM);
+        <span class="keyword">if</span> (p->remaining > <span class="number">0</span>)
+            enqueue(queue, p);
+    }
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography Section -->
+    <section id="photography" class="photography-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag animate-on-scroll">Creative Side</span>
+          <h2 class="section-title animate-on-scroll">
+            Photography<br /><span class="gradient-text">Through My Lens</span>
+          </h2>
+        </div>
+
+        <div class="photo-intro animate-on-scroll">
+          <p>
+            Photography is my way of pausing time and capturing emotions. From
+            golden hour landscapes to candid street moments, every frame tells a
+            story.
+          </p>
+        </div>
+
+        <div class="photo-categories animate-on-scroll">
+          <button class="photo-category active" data-category="all">All</button>
+          <button class="photo-category" data-category="landscape">
+            Landscapes
+          </button>
+          <button class="photo-category" data-category="portrait">
+            Portraits
+          </button>
+          <button class="photo-category" data-category="street">Street</button>
+        </div>
+
+        <div class="photo-gallery">
+          <div class="gallery-item animate-on-scroll" data-category="landscape">
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🏔️</span>
+                <p>Mountain Vista</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Mountain Vista</h4>
+              <p>Captured at golden hour</p>
+            </div>
+          </div>
+
+          <div
+            class="gallery-item gallery-item-tall animate-on-scroll"
+            data-category="portrait"
+          >
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>👤</span>
+                <p>Portrait Study</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Portrait Study</h4>
+              <p>Natural light portrait</p>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="street">
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🌆</span>
+                <p>Urban Moments</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Urban Moments</h4>
+              <p>City life captured</p>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="landscape">
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🌅</span>
+                <p>Sunset Serenity</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Sunset Serenity</h4>
+              <p>Evening colors</p>
+            </div>
+          </div>
+
+          <div
+            class="gallery-item gallery-item-wide animate-on-scroll"
+            data-category="landscape"
+          >
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🌊</span>
+                <p>Ocean Dreams</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Ocean Dreams</h4>
+              <p>Long exposure seascape</p>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="portrait">
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🎭</span>
+                <p>Candid Moments</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Candid Moments</h4>
+              <p>Authentic expressions</p>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="street">
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #ff0844 0%, #ffb199 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🚶</span>
+                <p>Street Stories</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Street Stories</h4>
+              <p>Life in motion</p>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="landscape">
+            <div
+              class="gallery-image"
+              style="
+                background: linear-gradient(135deg, #96fbc4 0%, #f9f586 100%);
+              "
+            >
+              <div class="gallery-placeholder">
+                <span>🌿</span>
+                <p>Nature's Details</p>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <h4>Nature's Details</h4>
+              <p>Macro photography</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photography Stats -->
+        <div class="photo-stats animate-on-scroll">
+          <div class="photo-stat">
+            <div class="photo-stat-icon">📷</div>
+            <div class="photo-stat-content">
+              <span class="photo-stat-number">500+</span>
+              <span class="photo-stat-label">Photos Taken</span>
+            </div>
+          </div>
+          <div class="photo-stat">
+            <div class="photo-stat-icon">🌍</div>
+            <div class="photo-stat-content">
+              <span class="photo-stat-number">10+</span>
+              <span class="photo-stat-label">Locations</span>
+            </div>
+          </div>
+          <div class="photo-stat">
+            <div class="photo-stat-icon">🏆</div>
+            <div class="photo-stat-content">
+              <span class="photo-stat-number">3</span>
+              <span class="photo-stat-label">Exhibitions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag animate-on-scroll">Get In Touch</span>
+          <h2 class="section-title animate-on-scroll">
+            Let's Build<br /><span class="gradient-text"
+              >Something Amazing</span
+            >
+          </h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info animate-on-scroll">
+            <p class="contact-text">
+              Whether you want to discuss operating systems, collaborate on a
+              project, or just want to chat about photography — I'm always open
+              to new connections!
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="contact-card-icon">📧</div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">Email</span>
+                  <a href="mailto:sukhansh@example.com">sukhansh@thapar.edu</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-card-icon">📍</div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">Location</span>
+                  <span>Patiala, Punjab, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="GitHub">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form animate-on-scroll" id="contactForm">
+            <div class="form-group">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                placeholder=" "
+              />
+              <label for="name">Your Name</label>
+              <span class="form-line"></span>
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder=" "
+              />
+              <label for="email">Your Email</label>
+              <span class="form-line"></span>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder=" "
+              ></textarea>
+              <label for="message">Your Message</label>
+              <span class="form-line"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">SM</span>
+            <span class="logo-dot"></span>
+          </div>
+          <p class="footer-text">Designed & Built with 💜 by Sukhansh Mittal</p>
+          <p class="footer-copyright">© 2024 All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
